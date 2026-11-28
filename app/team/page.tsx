@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import { getTeamContent } from "@/content/pages";
-import { SITE_URL, SITE_NAME } from "@/lib/site";
+import { SITE_URL, SITE_NAME, FOUNDER_SAME_AS } from "@/lib/site";
 import styles from "./team.module.css";
 
 export const metadata: Metadata = {
@@ -28,6 +28,7 @@ export default function TeamPage() {
         worksFor: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
         affiliation: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
         url: `${SITE_URL}/team`,
+        sameAs: FOUNDER_SAME_AS,
       }
     : null;
 
