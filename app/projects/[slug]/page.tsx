@@ -43,7 +43,7 @@ export async function generateMetadata({
   const title = [content.title, content.subtitle].filter(Boolean).join(" — ");
   const description =
     content.description ||
-    `${title} — a ${content.services.join(", ").toLowerCase() || "creative production"} project by Studio Stone Soup, ${content.year}.`;
+    `${title} — a ${content.services.join(", ").toLowerCase() || "creative"} project by Studio Stone Soup, ${content.year}.`;
 
   // Only an actual image makes a good OG/Twitter card — a video source
   // isn't a static preview image, so those cases fall back to the site

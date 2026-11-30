@@ -45,7 +45,7 @@ const bodoniModa = Bodoni_Moda({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Studio Stone Soup — Creative Production Studio, New York",
+    default: "Studio Stone Soup — Creative Direction & Film, New York",
     template: "%s — Studio Stone Soup",
   },
   description: SITE_DESCRIPTION,
@@ -53,14 +53,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
-    title: "Studio Stone Soup — Creative Production Studio, New York",
+    title: "Studio Stone Soup — Creative Direction & Film, New York",
     description: SITE_DESCRIPTION,
     url: SITE_URL,
     images: [{ url: "/images/logo.png", width: 502, height: 502, alt: SITE_NAME }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Studio Stone Soup — Creative Production Studio, New York",
+    title: "Studio Stone Soup — Creative Direction & Film, New York",
     description: SITE_DESCRIPTION,
     images: ["/images/logo.png"],
   },

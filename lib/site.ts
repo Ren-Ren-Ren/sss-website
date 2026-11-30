@@ -13,4 +13,4 @@ export const SITE_NAME = "Studio Stone Soup";
 export const FOUNDER_SAME_AS = ["https://www.instagram.com/zwr_____/"];
 export const GA_MEASUREMENT_ID = "G-9FGS91S5YL";
 export const SITE_DESCRIPTION =
-  "Studio Stone Soup is a creative production studio based in New York, working across creative direction, photography, motion, and post-production for fashion and beauty brands.";
+  "Creative direction, photography, and film for fashion, beauty, and lifestyle brands. Concept to shoot to delivery, from a New York studio.";

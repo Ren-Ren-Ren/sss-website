@@ -49,12 +49,6 @@ function media(dir: string, filename: string): Slide {
 // conflate the two).
 const rawProjects: Project[] = [
   {
-    slug: "26-essos",
-    dir: "ESSOS",
-    year: "2026",
-    slides: [media("ESSOS", "hero.mp4")],
-  },
-  {
     slug: "27-greyson-charleston",
     dir: "Greyson-Charleston",
     year: "2026",
@@ -84,12 +78,6 @@ const rawProjects: Project[] = [
     ],
   },
   {
-    slug: "29-hypebeast-cup-toki-suntory",
-    dir: "Hypebeast Cup x Toki Suntory",
-    year: "2026",
-    slides: [media("Hypebeast Cup x Toki Suntory", "hero.mp4")],
-  },
-  {
     slug: "30-unnecessary",
     dir: "Unnecessary",
     year: "2026",
@@ -101,24 +89,6 @@ const rawProjects: Project[] = [
       media("Unnecessary", "grid-04.jpg"),
       media("Unnecessary", "grid-05.jpg"),
       media("Unnecessary", "grid-06.jpg"),
-    ],
-  },
-  {
-    slug: "31-schon-playing-with-fire",
-    dir: "schon-playing-with-fire",
-    year: "2026",
-    slides: [media("schon-playing-with-fire", "hero.mp4")],
-  },
-  {
-    slug: "01-barcode",
-    dir: "Barcode",
-    year: "2026",
-    slides: [
-      media("Barcode", "hero.mp4"),
-      media("Barcode", "grid-01.jpg"),
-      media("Barcode", "grid-02.jpg"),
-      media("Barcode", "grid-03.jpg"),
-      media("Barcode", "grid-04.jpg"),
     ],
   },
   {
@@ -159,101 +129,12 @@ const rawProjects: Project[] = [
     ],
   },
   {
-    slug: "05-gxg-x-vogue",
-    dir: "Vogue magazine GXG",
-    year: "2026",
-    slides: [media("Vogue magazine GXG", "hero.mp4")],
-  },
-  {
-    slug: "06-holden-past-forward",
-    dir: "Holden-Past forward",
-    year: "2026",
-    slides: [
-      media("Holden-Past forward", "hero.mp4"),
-      media("Holden-Past forward", "grid-01.mp4"),
-    ],
-  },
-  {
-    slug: "07-kangol-fw25",
-    dir: "Kangol-FW25",
-    year: "2026",
-    slides: [media("Kangol-FW25", "hero.mp4")],
-  },
-  {
-    slug: "08-kylie-cosmetics-2-0",
-    dir: "08-Kylie cosmetics-2.0",
-    year: "2026",
-    slides: [
-      media("08-Kylie cosmetics-2.0", "hero.mp4"),
-      media("08-Kylie cosmetics-2.0", "grid-01.mp4"),
-      media("08-Kylie cosmetics-2.0", "grid-02.mp4"),
-    ],
-  },
-  {
-    slug: "09-kylie-cosmetics-intense",
-    dir: "09-Kylie cosmetics-intense",
-    year: "2026",
-    slides: [
-      media("09-Kylie cosmetics-intense", "hero.mov"),
-      media("09-Kylie cosmetics-intense", "grid-01.mov"),
-      media("09-Kylie cosmetics-intense", "grid-02.mov"),
-      media("09-Kylie cosmetics-intense", "grid-03.mov"),
-    ],
-  },
-  {
-    slug: "10-met-gala-x-tommy-hilfiger-25",
-    dir: "10-Met gala25-Tommy hilfiger",
-    year: "2026",
-    slides: [
-      media("10-Met gala25-Tommy hilfiger", "hero.jpg"),
-      media("10-Met gala25-Tommy hilfiger", "grid-01.jpg"),
-      media("10-Met gala25-Tommy hilfiger", "grid-02.jpg"),
-      media("10-Met gala25-Tommy hilfiger", "grid-03.jpg"),
-      media("10-Met gala25-Tommy hilfiger", "grid-04.jpg"),
-      media("10-Met gala25-Tommy hilfiger", "grid-05.jpg"),
-    ],
-  },
-  {
-    slug: "11-nars",
-    dir: "Nars",
-    year: "2026",
-    slides: [media("Nars", "hero.mp4")],
-    overlayTheme: "dark",
-  },
-  {
     slug: "12-pockets-day",
     dir: "pockets-day",
     year: "2026",
     slides: [
       media("pockets-day", "hero.mp4"),
       media("pockets-day", "grid-01.mp4"),
-    ],
-  },
-  {
-    slug: "13-shop-with-google",
-    dir: "shop-with-google",
-    year: "2026",
-    slides: [
-      media("shop-with-google", "hero-brown-eyeliner.mp4"),
-      media("shop-with-google", "grid-01-cream-blush.mp4"),
-      media("shop-with-google", "grid-02-glass-lip-gloss.mp4"),
-      media("shop-with-google", "grid-03-signs-bag-charms.mp4"),
-    ],
-  },
-  {
-    slug: "14-sealson-prologue",
-    dir: "sealson-prologue",
-    year: "2026",
-    slides: [media("sealson-prologue", "hero.mp4")],
-  },
-  {
-    slug: "15-self-service-magazine",
-    dir: "self-service-magazine",
-    year: "2026",
-    slides: [
-      media("self-service-magazine", "hero.mp4"),
-      media("self-service-magazine", "grid-01.mp4"),
-      media("self-service-magazine", "grid-02.mp4"),
     ],
   },
   {
@@ -270,23 +151,6 @@ const rawProjects: Project[] = [
       media("silvia-tcherassi", "grid-06.jpg"),
       media("silvia-tcherassi", "grid-07.jpg"),
     ],
-  },
-  {
-    slug: "17-the-cartier-box",
-    dir: "the-cartier-box",
-    year: "2026",
-    slides: [
-      media("the-cartier-box", "hero.mp4"),
-      media("the-cartier-box", "grid-01.mp4"),
-      media("the-cartier-box", "grid-02.mp4"),
-    ],
-    overlayTheme: "dark",
-  },
-  {
-    slug: "18-topicals-x-sephora",
-    dir: "18-Topicals-x-Sephora",
-    year: "2026",
-    slides: [media("18-Topicals-x-Sephora", "hero.mov")],
   },
   {
     slug: "19-sadia",
@@ -343,18 +207,6 @@ const rawProjects: Project[] = [
       media("Salt and Stone-Santal & Vetiver", "grid-02.jpg"),
       media("Salt and Stone-Santal & Vetiver", "grid-03.jpg"),
     ],
-  },
-  {
-    slug: "24-roku",
-    dir: "Roku-Enjoy the best of every season",
-    year: "2026",
-    slides: [media("Roku-Enjoy the best of every season", "hero.mp4")],
-  },
-  {
-    slug: "25-toki",
-    dir: "Toki-A Vibrant Taste Of Japan",
-    year: "2026",
-    slides: [media("Toki-A Vibrant Taste Of Japan", "hero.mp4")],
   },
 ];
 

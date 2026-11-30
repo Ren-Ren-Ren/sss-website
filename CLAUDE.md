@@ -91,6 +91,17 @@ solve different problems.
 
 ## Content editing (this matters for "where do I change X")
 
+- **No lighting-only / G&E jobs on the site — ever.** (Decided 2026-11-30
+  after Leo warned that showing them made it look like Stone Soup produced
+  other companies' productions, a blacklist risk with the production
+  companies that hire Ren as crew.) A job only becomes a case study if Stone
+  Soup's own role was creative direction / direction / photography / post.
+  Lighting Direction is not a studio service in any list, and clients Ren
+  only lit for don't go in the Team page CLIENTS list. Homepage reels follow
+  the same rule. "Production" as a Services tag only where Stone Soup really
+  held the budget and hired the crew. The 18 removed projects are
+  recoverable from git history (commit after a8e47ce) if ever needed.
+
 - Every project's TITLE / SUBTITLE / DESCRIPTION / SERVICES / CREDITS /
   YEAR lives in `content/case-studies/<dir>/content.txt` — **the only**
   place to edit that copy. `lib/projects.ts` intentionally has no
@@ -133,8 +144,8 @@ solve different problems.
   every time — this was a deliberate choice, not a default worth
   assuming.)
 - Case-study routes are one dynamic file, `app/projects/[slug]/page.tsx`,
-  not 25 individual folders — `generateStaticParams()` still prerenders all
-  25 at build time, so this is a maintenance simplification, not a behavior
+  not one folder per project — `generateStaticParams()` still prerenders
+  every project at build time, so this is a maintenance simplification, not a behavior
   change. If you ever need per-project overrides beyond what `lib/projects.ts`
   already models (`overlayTheme`, `focal`), they belong as data on `Project`,
   not as a reason to split a project back out into its own route file.
@@ -203,7 +214,7 @@ solve different problems.
 
 - **Grid/feed thumbnails go through `components/ThumbnailMedia.tsx`**, not
   a hand-rolled `<video>`/`<img>` switch — `WorkFeed.tsx` and
-  `ProjectsGrid.tsx` both use it. It exists specifically so the ~25 hero
+  `ProjectsGrid.tsx` both use it. It exists specifically so the many hero
   videos/images on the homepage feed and `/projects` grid aren't all
   fetched/autoplaying on first load: images get native `loading="lazy"`;
   video keeps its real `<video src>` tag in the server-rendered HTML (so a
@@ -268,7 +279,7 @@ solve different problems.
    explain — see the Turbopack gotcha above — rather than debugging a
    phantom bug.
 4. Full regression sweep before declaring anything finished:
-   `curl` status check on `/`, `/projects`, `/team`, and all 25
+   `curl` status check on `/`, `/projects`, `/team`, and every
    `/projects/<slug>` routes. All must 200.
 5. Visually verify the actual change in the browser (screenshot or
    computed-style check) — don't infer correctness from the diff alone.
