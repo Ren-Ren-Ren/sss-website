@@ -251,6 +251,14 @@ solve different problems.
 
 ## Known recurring gotchas
 
+- **Empty `public/homepage/` = folder missing on Vercel**: git doesn't track
+  empty folders, so removing every reel made the directory vanish on a fresh
+  clone and `readdirSync` crashed the production build (2026-11-30, commit
+  9b29f77). `getHomepageVideos()` now returns `[]` if the folder is missing,
+  but the homepage then shows an empty grey box — always keep at least one
+  reel in there. Reels must be landscape 16:9 and full-bleed (no diptych /
+  white borders); the hero box is `object-fit: cover`.
+
 - **Turbopack stale-cache renders**: after a multi-file edit or a
   font-loading change, the dev server sometimes shows glitched/stale
   content that the actual code doesn't explain. Don't debug the "bug" —
