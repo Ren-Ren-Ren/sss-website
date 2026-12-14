@@ -166,7 +166,11 @@ solve different problems.
   — `app/sitemap.ts`, `app/robots.ts`, `app/layout.tsx`'s `metadataBase`,
   and `app/projects/[slug]/page.tsx`'s `generateMetadata` all import from
   it instead of hardcoding the domain. If the domain ever changes, this is
-  the only file to edit.
+  the only file to edit. One exception: the `www` → apex redirect in
+  `next.config.mjs` repeats the domain, since it can't import TypeScript.
+- **Old URLs**: `next.config.mjs` redirects `/home`, `/about`, `/contact`
+  from the previous site. Removed case studies stay 404 on purpose (don't
+  redirect them) so Google drops them from search.
 - **Title template**: `app/layout.tsx`'s `metadata.title.template` is
   `"%s — Studio Stone Soup"`. Every inner page (`app/team/page.tsx`,
   `app/projects/page.tsx`, `app/projects/[slug]/page.tsx`) sets only its

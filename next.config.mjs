@@ -12,6 +12,23 @@
 const IMMUTABLE_MEDIA_CACHE_CONTROL = "public, max-age=31536000, immutable";
 
 const nextConfig = {
+  async redirects() {
+    return [
+      // One host only. The domain is repeated from lib/site.ts because this
+      // .mjs file can't import TypeScript.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.studiostonesoup.com" }],
+        destination: "https://studiostonesoup.com/:path*",
+        permanent: true,
+      },
+      // Pages from the previous site that Google still requests. Removed case
+      // studies are deliberately left as 404s so they drop out of the index.
+      { source: "/home", destination: "/", permanent: true },
+      { source: "/about", destination: "/team", permanent: true },
+      { source: "/contact", destination: "/team", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
